@@ -1,0 +1,14 @@
+version: '3.8'
+
+services: 
+  homelab-dashboard:
+    build: .
+    container_name: dsbd-python
+    ports:
+      - "345:345"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+
+
+    
